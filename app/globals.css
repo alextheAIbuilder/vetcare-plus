@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --teal: #0D9488;
+  --navy: #1E3A5F;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+  color: #1E3A5F;
+}
+
+.font-dmsans {
+  font-family: "DM Sans", sans-serif;
+}
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
+
+/* Subtle medical cross pattern */
+.med-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%230D9488' fill-opacity='0.05'%3E%3Crect x='17' y='10' width='6' height='20'/%3E%3Crect x='10' y='17' width='20' height='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #1E3A5F 0%, #0c2340 60%, #0D9488 100%);
+}
+
+.gradient-section {
+  background: linear-gradient(180deg, #ffffff 0%, #f0fdfa 100%);
+}
+
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(13, 148, 136, 0.15);
+}
+
+.btn-teal {
+  background: linear-gradient(135deg, #0D9488, #0f766e);
+  color: white;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.85rem 2rem;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+  box-shadow: 0 4px 15px rgba(13, 148, 136, 0.35);
+}
+.btn-teal:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(13, 148, 136, 0.5);
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255,255,255,0.6);
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.85rem 2rem;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+.btn-outline:hover {
+  background: white;
+  color: #1E3A5F;
+  border-color: white;
+  transform: translateY(-2px);
+}
+
+.btn-navy {
+  background: #1E3A5F;
+  color: white;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.85rem 2rem;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+.btn-navy:hover {
+  background: #152d4a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(30, 58, 95, 0.3);
+}
+
+section {
+  scroll-margin-top: 80px;
+}
